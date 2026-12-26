@@ -1,17 +1,17 @@
 {
  "schema_version": "2",
  "profile": "public",
- "generated_at": "2026-12-26T07:49:54+09:00",
- "as_of": "2026-12-26T07:49:54+09:00",
- "today": "2026-12-26",
- "item_count": 296,
- "previous_item_count": 295,
+ "generated_at": "2026-12-27T06:45:44+09:00",
+ "as_of": "2026-12-27T06:45:44+09:00",
+ "today": "2026-12-27",
+ "item_count": 295,
+ "previous_item_count": 296,
  "source_status": [
   {
    "source": "greeting-ats",
    "status": "SUCCESS",
-   "last_success_at": "2026-12-26T07:49:54+09:00",
-   "fetched": 513,
+   "last_success_at": "2026-12-27T06:45:44+09:00",
+   "fetched": 515,
    "kept": 134,
    "new": 0,
    "carried": 0,
@@ -20,7 +20,7 @@
   {
    "source": "ninehire-ats",
    "status": "SUCCESS",
-   "last_success_at": "2026-12-26T07:49:54+09:00",
+   "last_success_at": "2026-12-27T06:45:44+09:00",
    "fetched": 60,
    "kept": 24,
    "new": 0,
@@ -30,7 +30,7 @@
   {
    "source": "midas-recruiter",
    "status": "SUCCESS",
-   "last_success_at": "2026-12-26T07:49:54+09:00",
+   "last_success_at": "2026-12-27T06:45:44+09:00",
    "fetched": 1022,
    "kept": 26,
    "new": 0,
@@ -40,10 +40,10 @@
   {
    "source": "rallit",
    "status": "SUCCESS",
-   "last_success_at": "2026-12-26T07:49:54+09:00",
-   "fetched": 113,
-   "kept": 112,
-   "new": 39,
+   "last_success_at": "2026-12-27T06:45:44+09:00",
+   "fetched": 112,
+   "kept": 111,
+   "new": 31,
    "carried": 0,
    "error": null
   },
@@ -59,6 +59,44 @@
   }
  ],
  "items": [
+  {
+   "job_id": "rallit-8436",
+   "source": "rallit",
+   "source_job_id": "rallit:8436",
+   "company": "아우토크립트",
+   "title": "FMS 백엔드 개발자 [신입]",
+   "url": "https://www.rallit.com/positions/8436",
+   "deadline": "2026-12-27T23:59:59+09:00",
+   "deadline_now": "2026-12-27",
+   "deadline_type": "FIXED",
+   "skills": [
+    "java",
+    "spring",
+    "typescript",
+    "docker",
+    "kubernetes",
+    "security",
+    "devops"
+   ],
+   "region": "미기재",
+   "exp_tier": "신입",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "Java, Spring, TypeScript, Docker, Kubernetes, 보안, DevOps/SRE",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "cab9b510afab399c",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "BEGINNER",
+     "JUNIOR"
+    ]
+   }
+  },
   {
    "job_id": "midas-kolmar-137747",
    "source": "midas-recruiter",
@@ -80,7 +118,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3686976a1808402c",
    "extra": {
@@ -108,7 +146,7 @@
    "stack": "SI, SM, Business, PM, Technology, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "e9daf56039add463",
    "extra": {
@@ -137,7 +175,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "158e19eb3ece57ea",
    "extra": {
@@ -166,7 +204,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5b422261af1d286f",
    "extra": {
@@ -195,7 +233,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "15bf2b776cb40a98",
    "extra": {
@@ -224,7 +262,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ca7127b6c065fbe4",
    "extra": {
@@ -255,7 +293,7 @@
    "stack": "Java, Spring, MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "10dc76f9fd1def2a",
    "extra": {
@@ -283,7 +321,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "adadb0c08f8c5d6f",
    "extra": {
@@ -326,7 +364,7 @@
    "stack": "Java, Spring, Python, MariaDB, Redis, MongoDB, Docker, AWS, CI/CD, REST API, MSA, LLM",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "411615c4ec4a223e",
    "extra": {
@@ -356,7 +394,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "375533ddff558555",
    "extra": {
@@ -388,7 +426,7 @@
    "stack": "QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ccdb6c8c3aeba85b",
    "extra": {
@@ -415,7 +453,7 @@
    "stack": "IT기술, Smart Factory",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "81e793bb558a22dd",
    "extra": {
@@ -442,7 +480,7 @@
    "stack": "IT기술, IT인프라",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bb746b0ab6c8d5fe",
    "extra": {
@@ -469,7 +507,7 @@
    "stack": "IT기술, 솔루션엔지니어링",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4ac3fd4d71b640a3",
    "extra": {
@@ -496,7 +534,7 @@
    "stack": "IT기술, 솔루션엔지니어링",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6cad6a1223fdf5b3",
    "extra": {
@@ -523,7 +561,7 @@
    "stack": "IT기술, 솔루션엔지니어링",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "49ebaa1a4b4e9529",
    "extra": {
@@ -552,7 +590,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4256cb4dadca05b8",
    "extra": {
@@ -579,7 +617,7 @@
    "stack": "IT기술, 개발, 운영",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d5eddee3411ea91f",
    "extra": {
@@ -606,7 +644,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "fb9d51a9ded6d17d",
    "extra": {
@@ -635,7 +673,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "511bcdfc7eb798a8",
    "extra": {
@@ -663,7 +701,7 @@
    "stack": "디지털본부",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0fb8803a1cfdb261",
    "extra": {
@@ -691,7 +729,7 @@
    "stack": "기술",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "54460850a45196a6",
    "extra": {
@@ -719,7 +757,7 @@
    "stack": "기술",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "759877b955394781",
    "extra": {
@@ -747,7 +785,7 @@
    "stack": "기술",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "1ae30107584b6f69",
    "extra": {
@@ -775,7 +813,7 @@
    "stack": "기술",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3bc88955b264da2f",
    "extra": {
@@ -806,7 +844,7 @@
    "stack": "보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "07a1be9aeb8845bb",
    "extra": {
@@ -848,9 +886,55 @@
    "stack": "Java, Spring, Spring Boot, JPA, Kotlin, TypeScript, React, SQL, MySQL, MCP, AI Agent, Android, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a6238f3e6f6a411a",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9004",
+   "source": "rallit",
+   "source_job_id": "rallit:9004",
+   "company": "매드업",
+   "title": "[개발 본부] 주니어 백엔드 개발자 (전문연구요원 가능)",
+   "url": "https://www.rallit.com/positions/9004",
+   "deadline": "2027-01-03T23:59:59+09:00",
+   "deadline_now": "2027-01-03",
+   "deadline_type": "FIXED",
+   "skills": [
+    "java",
+    "python",
+    "cpp",
+    "redis",
+    "kafka",
+    "rabbitmq",
+    "kubernetes",
+    "aws",
+    "git",
+    "ci-cd",
+    "ai-agent",
+    "fastapi",
+    "security",
+    "devops",
+    "data"
+   ],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "Java, Python, C/C++, Redis, Kafka, RabbitMQ, Kubernetes, AWS, Git, CI/CD, AI Agent, FastAPI, 보안, DevOps/SRE, 데이터",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "5e0b446358b7bc17",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -880,7 +964,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "b8dc5588393842f3",
    "extra": {
@@ -908,7 +992,7 @@
    "stack": "수시",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ff0a72746efd26e9",
    "extra": {
@@ -936,7 +1020,7 @@
    "stack": "경력",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9e4e64051fe7f480",
    "extra": {
@@ -964,45 +1048,13 @@
    "stack": "경력",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "86aa9bdd3d8939f6",
    "extra": {
     "seed": "kt.recruiter.co.kr",
     "position_sn": 136453,
     "open_status": "OPEN"
-   }
-  },
-  {
-   "job_id": "rallit-14343",
-   "source": "rallit",
-   "source_job_id": "rallit:14343",
-   "company": "서울옥션",
-   "title": "웹서비스개발팀 시니어 백엔드(인프라·보안·DB) 개발자",
-   "url": "https://www.rallit.com/positions/14343",
-   "deadline": "2027-01-03T23:59:59+09:00",
-   "deadline_now": "2027-01-03",
-   "deadline_type": "FIXED",
-   "skills": [
-    "security",
-    "devops"
-   ],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "보안, DevOps/SRE",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "302d3365a5247623",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "SENIOR"
-    ]
    }
   },
   {
@@ -1026,12 +1078,48 @@
    "stack": "DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3e8f0af0dce11cae",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9203",
+   "source": "rallit",
+   "source_job_id": "rallit:9203",
+   "company": "더스윙",
+   "title": "백엔드 개발자",
+   "url": "https://www.rallit.com/positions/9203",
+   "deadline": "2027-01-04T23:59:59+09:00",
+   "deadline_now": "2027-01-04",
+   "deadline_type": "FIXED",
+   "skills": [
+    "spring",
+    "kotlin",
+    "redis",
+    "kafka"
+   ],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "Spring, Kotlin, Redis, Kafka",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "c10133914022e2b0",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
      "MIDDLE",
      "SENIOR"
     ]
@@ -1056,7 +1144,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3c5cc512e7dc7ae4",
    "extra": {
@@ -1084,7 +1172,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "b851fc3e2fc064c7",
    "extra": {
@@ -1114,7 +1202,7 @@
    "stack": "DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bec1534aa6c7f625",
    "extra": {
@@ -1144,7 +1232,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "057e04734bb37370",
    "extra": {
@@ -1172,7 +1260,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "456b361e883d4625",
    "extra": {
@@ -1213,7 +1301,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, SQL, PostgreSQL, Redis, Git, CI/CD, MSA, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "183afb9fbdf42c43",
    "extra": {
@@ -1243,7 +1331,7 @@
    "stack": "IT기술, 솔루션엔지니어링",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a07137f5e44a0fa0",
    "extra": {
@@ -1272,12 +1360,42 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "58391d553737a10a",
    "extra": {
     "seed": "gsitm.career.greetinghr.com",
     "opening_id": 233888
+   }
+  },
+  {
+   "job_id": "rallit-15107",
+   "source": "rallit",
+   "source_job_id": "rallit:15107",
+   "company": "인포그린",
+   "title": "[맘가이드] 백엔드 개발자",
+   "url": "https://www.rallit.com/positions/15107",
+   "deadline": "2027-01-27T23:59:59+09:00",
+   "deadline_now": "2027-01-27",
+   "deadline_type": "FIXED",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "93921f1fc3d8dbce",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE"
+    ]
    }
   },
   {
@@ -1299,7 +1417,7 @@
    "stack": "Technology",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6ecefe73e2b27f56",
    "extra": {
@@ -1318,52 +1436,31 @@
    "deadline_now": "2027-01-31",
    "deadline_type": "FIXED",
    "skills": [
-    "python"
+    "python",
+    "postgresql",
+    "docker",
+    "aws",
+    "git",
+    "llm",
+    "langchain",
+    "django",
+    "security",
+    "devops",
+    "data"
    ],
    "region": "서울",
    "exp_tier": "1~3년",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
-   "stack": "Python",
+   "stack": "Python, PostgreSQL, Docker, AWS, Git, LLM, LangChain, Django, 보안, DevOps/SRE, 데이터",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "bda2ea7684a26101",
+   "content_hash": "806fff253a5cf81c",
    "extra": {
     "partner_type": null,
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-15106",
-   "source": "rallit",
-   "source_job_id": "rallit:15106",
-   "company": "태흥",
-   "title": "백엔드 개발자 (산업안전 AI 서비스)",
-   "url": "https://www.rallit.com/positions/15106",
-   "deadline": "2027-02-01T23:59:59+09:00",
-   "deadline_now": "2027-02-01",
-   "deadline_type": "FIXED",
-   "skills": [],
-   "region": "경기",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "511aff059e37160c",
-   "extra": {
-    "partner_type": "WANTED",
     "job_levels": [
      "JUNIOR",
      "MIDDLE",
@@ -1392,7 +1489,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "b5bd9e6a908f4e82",
    "extra": {
@@ -1420,7 +1517,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d2e0b0ba4837fc50",
    "extra": {
@@ -1452,7 +1549,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6a2497286d0c0b9d",
    "extra": {
@@ -1480,7 +1577,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "77d7587ea692f268",
    "extra": {
@@ -1517,7 +1614,7 @@
    "stack": "Python, AWS, Linux, Git, LLM, PyTorch, TensorFlow, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "dacd4240a663b57d",
    "extra": {
@@ -1558,59 +1655,13 @@
    "stack": "Python, React, Vue, Docker, Linux, Git, REST API, MSA, LLM, PyTorch, TensorFlow, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f0e606b8f5947c3e",
    "extra": {
     "seed": "naviworks.ninehire.site",
     "recruitment_id": "be0e6ae0-9c62-11f1-9382-8fc85f154831",
     "career_range": null
-   }
-  },
-  {
-   "job_id": "rallit-10049",
-   "source": "rallit",
-   "source_job_id": "rallit:10049",
-   "company": "버즈빌(buzzvil)",
-   "title": "[광고 운영 시스템] 백엔드 개발자",
-   "url": "https://www.rallit.com/positions/10049",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [
-    "kotlin",
-    "python",
-    "typescript",
-    "mysql",
-    "redis",
-    "elasticsearch",
-    "kafka",
-    "kubernetes",
-    "aws",
-    "git",
-    "ci-cd",
-    "ai-agent",
-    "django",
-    "devops",
-    "data"
-   ],
-   "region": "서울",
-   "exp_tier": "신입",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "Kotlin, Python, TypeScript, MySQL, Redis, Elasticsearch, Kafka, Kubernetes, AWS, Git, CI/CD, AI Agent, Django, DevOps/SRE, 데이터",
-   "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "dc723cc388451cbd",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "BEGINNER",
-     "JUNIOR"
-    ]
    }
   },
   {
@@ -1648,41 +1699,9 @@
    "stack": "Java, Spring, Kotlin, Go, SQL, MySQL, MongoDB, Elasticsearch, Kafka, RabbitMQ, Docker, Kubernetes, AWS, MCP, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "58af7d93a63cfcce",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "BEGINNER",
-     "JUNIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-10647",
-   "source": "rallit",
-   "source_job_id": "rallit:10647",
-   "company": "이글로벌시스템",
-   "title": "[신입] 백엔드/서버 개발자",
-   "url": "https://www.rallit.com/positions/10647",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [
-    "linux"
-   ],
-   "region": "서울",
-   "exp_tier": "신입",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "Linux",
-   "process": "",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "fe17c0a928228b3a",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -1725,94 +1744,9 @@
    "stack": "Java, Spring, Spring Boot, Python, PostgreSQL, Oracle, Elasticsearch, Docker, MCP, LLM, RAG, AI Agent, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "21a5898536cea1e0",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "BEGINNER",
-     "JUNIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9548",
-   "source": "rallit",
-   "source_job_id": "rallit:9548",
-   "company": "위시스트",
-   "title": "[스니핏] 백엔드 개발자",
-   "url": "https://www.rallit.com/positions/9548",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [
-    "python",
-    "sql",
-    "postgresql",
-    "redis",
-    "rabbitmq",
-    "docker",
-    "aws",
-    "gcp",
-    "rest-api",
-    "llm",
-    "ai-agent",
-    "fastapi",
-    "devops"
-   ],
-   "region": "서울",
-   "exp_tier": "신입",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "Python, SQL, PostgreSQL, Redis, RabbitMQ, Docker, AWS, GCP, REST API, LLM, AI Agent, FastAPI, DevOps/SRE",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "2a13f935ab959f72",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "BEGINNER",
-     "JUNIOR",
-     "MIDDLE"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9745",
-   "source": "rallit",
-   "source_job_id": "rallit:9745",
-   "company": "오픈서베이",
-   "title": "백엔드 엔지니어(신입)",
-   "url": "https://www.rallit.com/positions/9745",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [
-    "java",
-    "spring",
-    "spring-boot",
-    "kotlin",
-    "sql",
-    "aws",
-    "git",
-    "llm",
-    "ai-agent"
-   ],
-   "region": "서울",
-   "exp_tier": "신입",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "Java, Spring, Spring Boot, Kotlin, SQL, AWS, Git, LLM, AI Agent",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "0dde85b8d3c2d7ed",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -1856,7 +1790,7 @@
    "stack": "Java, Spring, Kotlin, Go, SQL, MySQL, MongoDB, Elasticsearch, Kafka, RabbitMQ, Docker, Kubernetes, AWS, MCP, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2f1097fc67e11bb9",
    "extra": {
@@ -1900,7 +1834,7 @@
    "stack": "Java, Spring, Spring Boot, Kotlin, PostgreSQL, Docker, Kubernetes, AWS, GCP, Git, CI/CD, DevOps/SRE, MES/ERP",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4a10df42c5a5b14e",
    "extra": {
@@ -1930,7 +1864,7 @@
    "stack": "Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "04c989151f0d062e",
    "extra": {
@@ -1957,7 +1891,7 @@
    "stack": "인재풀",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5fa8086ba2db7a27",
    "extra": {
@@ -1986,7 +1920,7 @@
    "stack": "QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2d90c0d6bbb309ae",
    "extra": {
@@ -2018,7 +1952,7 @@
    "stack": "Java, Spring, PostgreSQL, MongoDB",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9ee4359e0303334f",
    "extra": {
@@ -2045,7 +1979,7 @@
    "stack": "스탭, Assistant",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a6fde387b57e9ca9",
    "extra": {
@@ -2074,7 +2008,7 @@
    "stack": "LLM",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "287673c6b2c0f631",
    "extra": {
@@ -2101,7 +2035,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "7d1e9609b194ca27",
    "extra": {
@@ -2130,7 +2064,7 @@
    "stack": "QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "823d15586d450bee",
    "extra": {
@@ -2157,7 +2091,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "7321359181a5b192",
    "extra": {
@@ -2187,7 +2121,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9238ccecce2d27d2",
    "extra": {
@@ -2220,7 +2154,7 @@
    "stack": "Python, Android, iOS, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9a914df1ba631aaf",
    "extra": {
@@ -2254,7 +2188,7 @@
    "stack": "Python, C/C++, Linux, Android, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4a174143babba8e3",
    "extra": {
@@ -2286,7 +2220,7 @@
    "stack": "C/C++, Linux, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bd01b73e761cb361",
    "extra": {
@@ -2339,7 +2273,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, Python, JavaScript, TypeScript, Node.js, React, Next.js, MySQL, PostgreSQL, Redis, Elasticsearch, Git, CI/CD, MCP, LLM, RAG, LangChain, AI Agent, 보안, QA, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "217e67446c4dae59",
    "extra": {
@@ -2370,13 +2304,43 @@
    "stack": "C/C++, C#",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "72aafcca462ea00d",
    "extra": {
     "seed": "naviworks.ninehire.site",
     "recruitment_id": "c81ba5d0-c939-11f1-9dee-f36326677c67",
     "career_range": null
+   }
+  },
+  {
+   "job_id": "rallit-10012",
+   "source": "rallit",
+   "source_job_id": "rallit:10012",
+   "company": "올세일코퍼레이션(ALLSALECorp)",
+   "title": "백엔드 개발자(Backend Engineer)",
+   "url": "https://www.rallit.com/positions/10012",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "295f55d1877c8cd3",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE"
+    ]
    }
   },
   {
@@ -2400,7 +2364,7 @@
    "stack": "Python",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "556b88d9b45351d6",
    "extra": {
@@ -2430,7 +2394,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "97fa61fae4e66db0",
    "extra": {
@@ -2460,7 +2424,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ed93723d509db6e9",
    "extra": {
@@ -2472,12 +2436,12 @@
    }
   },
   {
-   "job_id": "rallit-10228",
+   "job_id": "rallit-10198",
    "source": "rallit",
-   "source_job_id": "rallit:10228",
-   "company": "폴라리스쓰리디(Polaris3D)",
-   "title": "자율주행로봇 관제 시스템 백엔드 (서울)",
-   "url": "https://www.rallit.com/positions/10228",
+   "source_job_id": "rallit:10198",
+   "company": "화이트큐브",
+   "title": "[챌린저스] 백엔드 개발자",
+   "url": "https://www.rallit.com/positions/10198",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
@@ -2489,15 +2453,16 @@
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "1a31de4268f7ad7b",
+   "content_hash": "fbe4154f642cbb38",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
      "JUNIOR",
-     "MIDDLE"
+     "MIDDLE",
+     "SENIOR"
     ]
    }
   },
@@ -2523,103 +2488,9 @@
    "stack": "Python, C/C++",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "e91983b4181759d2",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-10304",
-   "source": "rallit",
-   "source_job_id": "rallit:10304",
-   "company": "골든플래닛",
-   "title": "AI 에이전트 백엔드 개발자",
-   "url": "https://www.rallit.com/positions/10304",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [
-    "ai-agent"
-   ],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "AI Agent",
-   "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "3cbab3c932a59a13",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-10350",
-   "source": "rallit",
-   "source_job_id": "rallit:10350",
-   "company": "왓섭",
-   "title": "백엔드 개발자",
-   "url": "https://www.rallit.com/positions/10350",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "c47ee68a0466a50d",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-10476",
-   "source": "rallit",
-   "source_job_id": "rallit:10476",
-   "company": "씨드로닉스",
-   "title": "백엔드 엔지니어",
-   "url": "https://www.rallit.com/positions/10476",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "a6ab3390f8b332ab",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -2647,7 +2518,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a803a732dda9c346",
    "extra": {
@@ -2677,7 +2548,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3342f5b5277aa0a0",
    "extra": {
@@ -2686,35 +2557,6 @@
      "JUNIOR",
      "MIDDLE",
      "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-10648",
-   "source": "rallit",
-   "source_job_id": "rallit:10648",
-   "company": "이글로벌시스템",
-   "title": "백엔드/서버 개발자",
-   "url": "https://www.rallit.com/positions/10648",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "b371ca933d1ee861",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR"
     ]
    }
   },
@@ -2744,73 +2586,13 @@
    "stack": "Java, Spring, JavaScript, MySQL, Oracle, MSSQL",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d9f1739773616428",
    "extra": {
     "partner_type": null,
     "job_levels": [
      "JUNIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-13195",
-   "source": "rallit",
-   "source_job_id": "rallit:13195",
-   "company": "스콘에이아이(SconAI)",
-   "title": "[AI 통역 서비스] 백엔드 개발자",
-   "url": "https://www.rallit.com/positions/13195",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "e2e07b2d6812f3a1",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-14391",
-   "source": "rallit",
-   "source_job_id": "rallit:14391",
-   "company": "코닉오토메이션",
-   "title": "백엔드 개발자",
-   "url": "https://www.rallit.com/positions/14391",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "경기",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "760199b783c758a8",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE"
     ]
    }
   },
@@ -2833,7 +2615,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f7f52db35a9cb050",
    "extra": {
@@ -2842,35 +2624,6 @@
      "JUNIOR",
      "MIDDLE",
      "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-14779",
-   "source": "rallit",
-   "source_job_id": "rallit:14779",
-   "company": "업마운트 (Upmount co., Ltd.)",
-   "title": "AI 네이티브 풀사이클 개발자 (백엔드·프론트엔드·데브옵스, 1~3년)",
-   "url": "https://www.rallit.com/positions/14779",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "프론트엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "ad1ed73bbeea8496",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR"
     ]
    }
   },
@@ -2907,7 +2660,7 @@
    "stack": "Spring, Spring Boot, JPA, Kotlin, MySQL, AWS, Git, CI/CD, REST API, gRPC, MSA, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c6b538ce020c9056",
    "extra": {
@@ -2939,39 +2692,9 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "dbd001b81114de71",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-8406",
-   "source": "rallit",
-   "source_job_id": "rallit:8406",
-   "company": "메디아크",
-   "title": "AI 백엔드 개발자",
-   "url": "https://www.rallit.com/positions/8406",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "f041219cd0bab16f",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -3012,7 +2735,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, Kotlin, MySQL, Oracle, Kubernetes, AWS, Git, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "14150edb2fbd0f79",
    "extra": {
@@ -3024,12 +2747,12 @@
    }
   },
   {
-   "job_id": "rallit-8493",
+   "job_id": "rallit-8488",
    "source": "rallit",
-   "source_job_id": "rallit:8493",
-   "company": "어드바이저로렌",
-   "title": "백엔드 개발자 (AI Backend Engineer)",
-   "url": "https://www.rallit.com/positions/8493",
+   "source_job_id": "rallit:8488",
+   "company": "고위드",
+   "title": "[지출최적화] Backend Engineer (백엔드 개발자)",
+   "url": "https://www.rallit.com/positions/8488",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
@@ -3041,16 +2764,15 @@
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "475ed7693486dff5",
+   "content_hash": "7e669066fb955d1f",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
      "JUNIOR",
-     "MIDDLE",
-     "SENIOR"
+     "MIDDLE"
     ]
    }
   },
@@ -3075,7 +2797,7 @@
    "stack": "Python",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9a0e86aea1f6f206",
    "extra": {
@@ -3084,6 +2806,97 @@
      "JUNIOR",
      "MIDDLE",
      "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-8534",
+   "source": "rallit",
+   "source_job_id": "rallit:8534",
+   "company": "고위드",
+   "title": "[카드] Backend Engineer (백엔드 개발자)",
+   "url": "https://www.rallit.com/positions/8534",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "ccf7cc6f367e6e49",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-8572",
+   "source": "rallit",
+   "source_job_id": "rallit:8572",
+   "company": "언더라이터",
+   "title": "서버/백엔드 개발자",
+   "url": "https://www.rallit.com/positions/8572",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "454ffaeff95d3066",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-8704",
+   "source": "rallit",
+   "source_job_id": "rallit:8704",
+   "company": "인커럽트",
+   "title": "풀스택/백엔드 개발자",
+   "url": "https://www.rallit.com/positions/8704",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "풀스택",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "8e8c089f3c2dc94f",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE"
     ]
    }
   },
@@ -3106,7 +2919,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3986f2080bc30e95",
    "extra": {
@@ -3128,18 +2941,35 @@
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
-   "skills": [],
+   "skills": [
+    "kotlin",
+    "python",
+    "typescript",
+    "mysql",
+    "redis",
+    "elasticsearch",
+    "kafka",
+    "kubernetes",
+    "aws",
+    "git",
+    "ci-cd",
+    "llm",
+    "ai-agent",
+    "django",
+    "devops",
+    "data"
+   ],
    "region": "서울",
    "exp_tier": "1~3년",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
-   "stack": "",
+   "stack": "Kotlin, Python, TypeScript, MySQL, Redis, Elasticsearch, Kafka, Kubernetes, AWS, Git, CI/CD, LLM, AI Agent, Django, DevOps/SRE, 데이터",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "23a5a54a862feb0b",
+   "content_hash": "ef7a68e3f8f8b443",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -3178,9 +3008,39 @@
    "stack": "Java, Spring, JavaScript, Linux, Git, REST API, Android, 데이터, MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "24034e19ea42ba3c",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9047",
+   "source": "rallit",
+   "source_job_id": "rallit:9047",
+   "company": "지로",
+   "title": "백엔드 개발자 (NestJS)",
+   "url": "https://www.rallit.com/positions/9047",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "09da3a642d760cf1",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -3208,7 +3068,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "51b667dce3858c03",
    "extra": {
@@ -3238,7 +3098,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "fcd59c7982476c8e",
    "extra": {
@@ -3269,7 +3129,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c48ebc6ed8bb7c2b",
    "extra": {
@@ -3300,40 +3160,9 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cd688a6e87c8e24d",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "JUNIOR",
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9498",
-   "source": "rallit",
-   "source_job_id": "rallit:9498",
-   "company": "원프레딕트(onepredict)",
-   "title": "Backend Developer(백엔드 개발자)",
-   "url": "https://www.rallit.com/positions/9498",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "1~3년",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "76edbca4c03a90d1",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -3367,7 +3196,7 @@
    "stack": "JavaScript, TypeScript, Node.js, AWS",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "79be2a5074efafbf",
    "extra": {
@@ -3410,7 +3239,7 @@
    "stack": "Java, Spring, Spring Boot, TypeScript, MariaDB, PostgreSQL, AWS, Git, REST API, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "390a0fe346b3a150",
    "extra": {
@@ -3422,12 +3251,12 @@
    }
   },
   {
-   "job_id": "rallit-9744",
+   "job_id": "rallit-9721",
    "source": "rallit",
-   "source_job_id": "rallit:9744",
-   "company": "오픈서베이",
-   "title": "백엔드 엔지니어(1~3년)",
-   "url": "https://www.rallit.com/positions/9744",
+   "source_job_id": "rallit:9721",
+   "company": "스타집",
+   "title": "블록체인 백엔드 개발자",
+   "url": "https://www.rallit.com/positions/9721",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
@@ -3439,14 +3268,15 @@
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "4c4c708e4d658713",
+   "content_hash": "767b038e79c4b926",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
-     "JUNIOR"
+     "JUNIOR",
+     "MIDDLE"
     ]
    }
   },
@@ -3460,26 +3290,54 @@
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "c7fb17ef120142e4",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9802",
+   "source": "rallit",
+   "source_job_id": "rallit:9802",
+   "company": "에이에프아이",
+   "title": "[뒤끝] 백엔드 개발자 (게임서버 플랫폼/K8s)",
+   "url": "https://www.rallit.com/positions/9802",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
    "skills": [
-    "typescript",
-    "mysql",
-    "postgresql"
+    "kubernetes"
    ],
    "region": "서울",
    "exp_tier": "1~3년",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
-   "stack": "TypeScript, MySQL, PostgreSQL",
+   "stack": "Kubernetes",
    "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "7d4c8b8f8ecb587a",
+   "content_hash": "1829d6b3c872358b",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
-     "JUNIOR"
+     "JUNIOR",
+     "MIDDLE"
     ]
    }
   },
@@ -3502,7 +3360,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "83148da587b355ec",
    "extra": {
@@ -3510,6 +3368,37 @@
     "job_levels": [
      "JUNIOR",
      "MIDDLE"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9923",
+   "source": "rallit",
+   "source_job_id": "rallit:9923",
+   "company": "인플루엔셜(윌라)",
+   "title": "백엔드 개발자",
+   "url": "https://www.rallit.com/positions/9923",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "1~3년",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "6f559bbef091382f",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "JUNIOR",
+     "MIDDLE",
+     "SENIOR"
     ]
    }
   },
@@ -3532,7 +3421,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "abdac85534f503ef",
    "extra": {
@@ -3570,7 +3459,7 @@
    "stack": "Java, Spring, Spring Boot, MySQL, Redis, AWS, Git",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c05ae3c8def175d2",
    "extra": {
@@ -3600,7 +3489,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2aa3292be357a2d7",
    "extra": {
@@ -3646,7 +3535,7 @@
    "stack": "Spring, Spring Boot, Python, JavaScript, Node.js, Kubernetes, LLM, RAG, LangChain, AI Agent, FastAPI, Django, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9a6e02a43f11bc46",
    "extra": {
@@ -3673,7 +3562,7 @@
    "stack": "Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5eb47df2120f1c09",
    "extra": {
@@ -3702,7 +3591,7 @@
    "stack": "DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0c79d8c1c536f38c",
    "extra": {
@@ -3729,7 +3618,7 @@
    "stack": "Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9f60939eed4877fd",
    "extra": {
@@ -3756,7 +3645,7 @@
    "stack": "Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a306f40636ec305a",
    "extra": {
@@ -3785,7 +3674,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "b8521e4dc7207994",
    "extra": {
@@ -3812,7 +3701,7 @@
    "stack": "크리에이티브, 제작",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cd123cfb96a48b3f",
    "extra": {
@@ -3839,7 +3728,7 @@
    "stack": "크리에이티브, 제작",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5e18755b0db4ecef",
    "extra": {
@@ -3866,7 +3755,7 @@
    "stack": "크리에이티브, 제작",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "09eef64df2b46e98",
    "extra": {
@@ -3895,7 +3784,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "31847806e10022df",
    "extra": {
@@ -3922,7 +3811,7 @@
    "stack": "경영지원",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ce95bcf724545573",
    "extra": {
@@ -3951,7 +3840,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ddcfd62908afe96d",
    "extra": {
@@ -3980,7 +3869,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3e7a6826b0483be3",
    "extra": {
@@ -4009,7 +3898,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cdaf076b4ecf1937",
    "extra": {
@@ -4036,7 +3925,7 @@
    "stack": "기술",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "71e672a6f4c09ac1",
    "extra": {
@@ -4063,7 +3952,7 @@
    "stack": "기술",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ae6095d18b6b2812",
    "extra": {
@@ -4090,7 +3979,7 @@
    "stack": "크리에이티브, 제작",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "995f42b0ecf86c95",
    "extra": {
@@ -4117,7 +4006,7 @@
    "stack": "사업관리",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5e8e01621c01b1f7",
    "extra": {
@@ -4144,7 +4033,7 @@
    "stack": "사업관리",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "58226eaea78ed984",
    "extra": {
@@ -4171,7 +4060,7 @@
    "stack": "사업관리",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "8f7f43a7bd92e1b5",
    "extra": {
@@ -4206,7 +4095,7 @@
    "stack": "Java, Spring, Spring Boot, Kotlin, AWS, MSA, AI Agent",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cc5df09c8db83747",
    "extra": {
@@ -4235,7 +4124,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bbbe5610bcfa7001",
    "extra": {
@@ -4264,7 +4153,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "de9934d1fc3cd090",
    "extra": {
@@ -4294,7 +4183,7 @@
    "stack": "보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "048ab6bbc6395588",
    "extra": {
@@ -4321,7 +4210,7 @@
    "stack": "기술, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "8beb9c012e05e2e0",
    "extra": {
@@ -4359,7 +4248,7 @@
    "stack": "Java, Kotlin, MySQL, Redis, MongoDB, Elasticsearch, Kafka, Docker, Kubernetes, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "22a84768e1969adf",
    "extra": {
@@ -4386,7 +4275,7 @@
    "stack": "기술, 개발",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "7504ff4f8f6178af",
    "extra": {
@@ -4413,7 +4302,7 @@
    "stack": "기술, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cf0cbbdd58594965",
    "extra": {
@@ -4440,7 +4329,7 @@
    "stack": "기술, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "df26901bb86a7d98",
    "extra": {
@@ -4467,7 +4356,7 @@
    "stack": "기술, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "af9c4b0c8da67463",
    "extra": {
@@ -4494,7 +4383,7 @@
    "stack": "기술, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6cf40ac8a54a27ab",
    "extra": {
@@ -4529,7 +4418,7 @@
    "stack": "Java, Spring, Kotlin, Docker, Kubernetes, REST API, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d2eaa5a774829169",
    "extra": {
@@ -4558,7 +4447,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "df352dccf9e950f2",
    "extra": {
@@ -4587,7 +4476,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "90d2d5fd410d195e",
    "extra": {
@@ -4614,7 +4503,7 @@
    "stack": "연구, 전자재료",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "14c6dfcef61b67bb",
    "extra": {
@@ -4652,7 +4541,7 @@
    "stack": "Java, Spring, Spring Boot, Kotlin, MySQL, Redis, Elasticsearch, Kafka, AWS, MSA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "75f2682382280555",
    "extra": {
@@ -4688,7 +4577,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, Redis, Kafka, AWS, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "aa8da836d74bb231",
    "extra": {
@@ -4726,7 +4615,7 @@
    "stack": "Java, Spring, Spring Boot, Redis, Elasticsearch, Kafka, Kubernetes, AWS, QA, 데이터",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c4a3622f2bef7f31",
    "extra": {
@@ -4763,7 +4652,7 @@
    "stack": "Java, Spring, Kotlin, AWS, MSA, MCP, LLM, AI Agent, MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "e99bb4a301e98c9d",
    "extra": {
@@ -4790,7 +4679,7 @@
    "stack": "테크, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9cb3bf18e6aac90f",
    "extra": {
@@ -4817,7 +4706,7 @@
    "stack": "테크, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ad72feb161d19309",
    "extra": {
@@ -4844,7 +4733,7 @@
    "stack": "테크, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d5d68cf52161b156",
    "extra": {
@@ -4871,7 +4760,7 @@
    "stack": "테크, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "71cae9abbb4aaecb",
    "extra": {
@@ -4898,7 +4787,7 @@
    "stack": "테크, 개발",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "71f3099b09276ce2",
    "extra": {
@@ -4927,7 +4816,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0c99d551e8d97c9f",
    "extra": {
@@ -4956,7 +4845,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "51d4c1c14c711524",
    "extra": {
@@ -4985,7 +4874,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "47812b7865ecdbaf",
    "extra": {
@@ -5014,7 +4903,7 @@
    "stack": "DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c402b0043e006266",
    "extra": {
@@ -5043,7 +4932,7 @@
    "stack": "iOS",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ae1997f4073ed8de",
    "extra": {
@@ -5072,7 +4961,7 @@
    "stack": "QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c0cdad2c49464adf",
    "extra": {
@@ -5110,7 +4999,7 @@
    "stack": "Java, Spring, Spring Batch, Kotlin, SQL, Redis, Kafka, AWS, MSA, AI Agent",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a47438e5503e092f",
    "extra": {
@@ -5139,7 +5028,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "261cb968f604c947",
    "extra": {
@@ -5168,7 +5057,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "231ce362ee3a7273",
    "extra": {
@@ -5197,7 +5086,7 @@
    "stack": "LLM",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "7f9915be01f045c8",
    "extra": {
@@ -5226,7 +5115,7 @@
    "stack": "LLM",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "240cc8fa5e558966",
    "extra": {
@@ -5253,7 +5142,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3a94e8664fb092f9",
    "extra": {
@@ -5282,7 +5171,7 @@
    "stack": "LLM",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9723def82988ea2a",
    "extra": {
@@ -5309,7 +5198,7 @@
    "stack": "PM",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f73f8edc6762ff8f",
    "extra": {
@@ -5336,7 +5225,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ccf7d9407836b442",
    "extra": {
@@ -5363,7 +5252,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "df9e4ca45f535115",
    "extra": {
@@ -5390,7 +5279,7 @@
    "stack": "Business Development",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "db479d3c7978278c",
    "extra": {
@@ -5422,7 +5311,7 @@
    "stack": "Kubernetes, CI/CD, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9cfc9546457686fc",
    "extra": {
@@ -5451,7 +5340,7 @@
    "stack": "QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9704a52b83095ce5",
    "extra": {
@@ -5478,7 +5367,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5c6981d9b83a7c72",
    "extra": {
@@ -5505,7 +5394,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d43458110e9be5cc",
    "extra": {
@@ -5532,7 +5421,7 @@
    "stack": "Business Development",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "db365be599cf2f58",
    "extra": {
@@ -5559,7 +5448,7 @@
    "stack": "Tech",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "623f8aac5716c2fc",
    "extra": {
@@ -5586,7 +5475,7 @@
    "stack": "Business Development",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f125d72b88985f40",
    "extra": {
@@ -5613,7 +5502,7 @@
    "stack": "Business Development",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5ea7fbbc3bf28aa1",
    "extra": {
@@ -5640,7 +5529,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bc77683516bb1c75",
    "extra": {
@@ -5669,7 +5558,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "47d6174151d00c20",
    "extra": {
@@ -5706,7 +5595,7 @@
    "stack": "Java, Python, JavaScript, Node.js, Kubernetes, AWS, Git, CI/CD, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "44800425c7fed2e8",
    "extra": {
@@ -5743,7 +5632,7 @@
    "stack": "Python, SQL, MySQL, PostgreSQL, Redis, MongoDB, AWS, 보안, Shell",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9dc604c194281153",
    "extra": {
@@ -5772,7 +5661,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d9f50c930637991b",
    "extra": {
@@ -5812,7 +5701,7 @@
    "stack": "Java, Spring, Kotlin, Redis, MongoDB, Elasticsearch, Kafka, Kubernetes, AWS, CI/CD, AI Agent, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "28d2da13dc8c145e",
    "extra": {
@@ -5841,7 +5730,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f10f1bc06899befd",
    "extra": {
@@ -5874,7 +5763,7 @@
    "stack": "Kubernetes, AWS, CI/CD, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ef426f4f62d0000d",
    "extra": {
@@ -5908,7 +5797,7 @@
    "stack": "Docker, AWS, LLM, PyTorch, FastAPI, 데이터",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "1f618fb9e02994b8",
    "extra": {
@@ -5937,7 +5826,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4be92ab5eb1cd1e0",
    "extra": {
@@ -5964,7 +5853,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a5ad89a5b384ed4d",
    "extra": {
@@ -5991,7 +5880,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0a256a8b5673b92c",
    "extra": {
@@ -6020,7 +5909,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "8f9b62c5964d4ab8",
    "extra": {
@@ -6047,7 +5936,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c2cf7e268105d5f2",
    "extra": {
@@ -6074,7 +5963,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "fe4bc7fdb58f1ffa",
    "extra": {
@@ -6114,7 +6003,7 @@
    "stack": "Java, Spring, Kotlin, Kafka, Kubernetes, AWS, CI/CD, REST API, gRPC, AI Agent, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4f003910754a69a6",
    "extra": {
@@ -6144,7 +6033,7 @@
    "stack": "보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "05c6d2cf1ad6dff3",
    "extra": {
@@ -6173,7 +6062,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "5bae42d6cc73f7da",
    "extra": {
@@ -6212,7 +6101,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, QueryDSL, Kotlin, MySQL, Redis, Kafka, MSA, AI Agent",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "b04ed8205cf7cb28",
    "extra": {
@@ -6241,7 +6130,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a06129bf62ae70c3",
    "extra": {
@@ -6270,7 +6159,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "05fb740949750c94",
    "extra": {
@@ -6299,7 +6188,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "81aaf14809ae06eb",
    "extra": {
@@ -6335,7 +6224,7 @@
    "stack": "Java, Spring, Kotlin, Kafka, Kubernetes, AWS, CI/CD, AI Agent",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "9750aa408abcd5cd",
    "extra": {
@@ -6371,7 +6260,7 @@
    "stack": "Java, Spring, Kotlin, Kafka, Kubernetes, AWS, CI/CD, AI Agent",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "628d60847b72a1e8",
    "extra": {
@@ -6410,7 +6299,7 @@
    "stack": "JavaScript, TypeScript, React, Next.js, Docker, Kubernetes, AWS, Git, CI/CD, AI Agent, 데이터",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "e2862239f9ccbe00",
    "extra": {
@@ -6437,7 +6326,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "943d2219509c01ac",
    "extra": {
@@ -6464,7 +6353,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d1a3ff6b1385bcf1",
    "extra": {
@@ -6491,7 +6380,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "869397b7ab3ed681",
    "extra": {
@@ -6518,7 +6407,7 @@
    "stack": "Backend Engineering",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "afa7e979229752c9",
    "extra": {
@@ -6556,7 +6445,7 @@
    "stack": "Kafka, Kubernetes, AWS, Git, CI/CD, MCP, LLM, AI Agent, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "351a5d8a5e5a19b3",
    "extra": {
@@ -6591,7 +6480,7 @@
    "stack": "Java, Spring, Kotlin, Redis, MongoDB, MSA, AI Agent",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "1d9756b7463c219b",
    "extra": {
@@ -6620,7 +6509,7 @@
    "stack": "MES/ERP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "22456189915091eb",
    "extra": {
@@ -6649,7 +6538,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a67b8876eb547db8",
    "extra": {
@@ -6678,7 +6567,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "681569e383d54bf0",
    "extra": {
@@ -6705,7 +6594,7 @@
    "stack": "상시",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0f247942ddbc9a13",
    "extra": {
@@ -6733,7 +6622,7 @@
    "stack": "경력직수시채용",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "22d8bdcb83fb09b4",
    "extra": {
@@ -6761,7 +6650,7 @@
    "stack": "경력직수시채용",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6b02bc493098446d",
    "extra": {
@@ -6789,7 +6678,7 @@
    "stack": "경력직수시채용",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6ca0f0a2db61cc8c",
    "extra": {
@@ -6817,7 +6706,7 @@
    "stack": "경력직수시채용",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2999c008a5b1001a",
    "extra": {
@@ -6845,7 +6734,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "437d2ad5a96b525d",
    "extra": {
@@ -6897,7 +6786,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, JavaScript, TypeScript, React, Vue, Next.js, MySQL, PostgreSQL, Redis, Elasticsearch, MCP, LLM, RAG, LangChain, AI Agent, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "dcf03fef2184250f",
    "extra": {
@@ -6932,7 +6821,7 @@
    "stack": "AWS, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a5f10310ce715c8b",
    "extra": {
@@ -6969,7 +6858,7 @@
    "stack": "Java, Python, AWS, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c21d4113a79431a8",
    "extra": {
@@ -7000,7 +6889,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6a2902c87aa40ad1",
    "extra": {
@@ -7040,7 +6929,7 @@
    "stack": "Java, Spring, Python, PostgreSQL, Git, REST API, RAG, 보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f3f2697bcaf3080f",
    "extra": {
@@ -7075,7 +6964,7 @@
    "stack": "보안, QA, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2168e01d562f2726",
    "extra": {
@@ -7113,7 +7002,7 @@
    "stack": "Docker, Kubernetes, AWS, GCP, LLM, RAG",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "24af7e259be572cb",
    "extra": {
@@ -7149,7 +7038,7 @@
    "stack": "Docker, Kubernetes, AWS, GCP",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ee4d718749ecf853",
    "extra": {
@@ -7183,7 +7072,7 @@
    "stack": "보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "8a694b2b31d19cac",
    "extra": {
@@ -7193,6 +7082,65 @@
      "over": 4,
      "below": 12
     }
+   }
+  },
+  {
+   "job_id": "rallit-10052",
+   "source": "rallit",
+   "source_job_id": "rallit:10052",
+   "company": "로앤컴퍼니(lawtalk)",
+   "title": "슈퍼로이어 백엔드 개발자 (5년 이상)",
+   "url": "https://www.rallit.com/positions/10052",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "a4bd5543560d1a88",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-10143",
+   "source": "rallit",
+   "source_job_id": "rallit:10143",
+   "company": "핀다(FINDA)",
+   "title": "백엔드 개발자",
+   "url": "https://www.rallit.com/positions/10143",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "727c011d309655dd",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE"
+    ]
    }
   },
   {
@@ -7216,12 +7164,42 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "80937e20fafd3c58",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-10195",
+   "source": "rallit",
+   "source_job_id": "rallit:10195",
+   "company": "화이트큐브",
+   "title": "[챌린저스] 백엔드 리드",
+   "url": "https://www.rallit.com/positions/10195",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "2cf2866d89b2e885",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
      "SENIOR"
     ]
    }
@@ -7247,39 +7225,9 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "65dfff1bb0ceeb86",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-10339",
-   "source": "rallit",
-   "source_job_id": "rallit:10339",
-   "company": "컬리",
-   "title": "커머스 시니어 백엔드 개발자(홈/전시/광고)",
-   "url": "https://www.rallit.com/positions/10339",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "66225abef017b0fe",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -7307,7 +7255,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f85a45701b4798e3",
    "extra": {
@@ -7342,9 +7290,39 @@
    "stack": "Java, Kotlin, JavaScript, Node.js",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "6794fc5a17112bdc",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-10454",
+   "source": "rallit",
+   "source_job_id": "rallit:10454",
+   "company": "바딧",
+   "title": "백엔드 개발자 (5년 이상)",
+   "url": "https://www.rallit.com/positions/10454",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "미기재",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "e06b26c01fe15a41",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -7376,7 +7354,7 @@
    "stack": "Java, Python, JavaScript",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2f970565e975cb2e",
    "extra": {
@@ -7407,7 +7385,7 @@
    "stack": "C#",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "01075c81f23163d2",
    "extra": {
@@ -7437,7 +7415,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "59ec6bf43b5b58cb",
    "extra": {
@@ -7470,7 +7448,7 @@
    "stack": "JavaScript, TypeScript",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "13a527b44d28b960",
    "extra": {
@@ -7508,9 +7486,46 @@
    "stack": "Java, Spring, Spring Boot, Kotlin, JavaScript, Node.js, MySQL, AWS",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0c9fe261ddd78e03",
+   "extra": {
+    "partner_type": null,
+    "job_levels": [
+     "MIDDLE"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-1781",
+   "source": "rallit",
+   "source_job_id": "rallit:1781",
+   "company": "캐시멜로",
+   "title": "핀테크기업 [캐시멜로] 백엔드 개발자 채용 (경력3년 이상)",
+   "url": "https://www.rallit.com/positions/1781",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [
+    "java",
+    "spring",
+    "spring-boot",
+    "jpa",
+    "mybatis",
+    "mysql",
+    "redis"
+   ],
+   "region": "서울",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "Java, Spring, Spring Boot, JPA, MyBatis, MySQL, Redis",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "2e59b0946fa05c5b",
    "extra": {
     "partner_type": null,
     "job_levels": [
@@ -7541,7 +7556,7 @@
    "stack": "Java, Spring, JavaScript",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "652eff9f653b4b72",
    "extra": {
@@ -7576,7 +7591,7 @@
    "stack": "Java, JavaScript, MySQL, Oracle, MSSQL",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0df76e393188b1b7",
    "extra": {
@@ -7614,7 +7629,7 @@
    "stack": "Java, Spring, Spring Boot, MyBatis, JavaScript, Vue, MySQL, MariaDB",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f6d2771c16e3c121",
    "extra": {
@@ -7625,32 +7640,71 @@
    }
   },
   {
-   "job_id": "rallit-2047",
+   "job_id": "rallit-217",
    "source": "rallit",
-   "source_job_id": "rallit:2047",
-   "company": "하이프로토콜",
-   "title": "[Web3] 크로스체인 프로토콜 백엔드 시니어 개발자 채용",
-   "url": "https://www.rallit.com/positions/2047",
+   "source_job_id": "rallit:217",
+   "company": "디에스랩글로벌",
+   "title": "백엔드 개발자",
+   "url": "https://www.rallit.com/positions/217",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
    "skills": [
-    "typescript",
-    "postgresql",
-    "redis",
-    "aws"
+    "docker",
+    "kubernetes",
+    "aws",
+    "fastapi",
+    "django"
    ],
    "region": "서울",
    "exp_tier": "경력",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
-   "stack": "TypeScript, PostgreSQL, Redis, AWS",
+   "stack": "Docker, Kubernetes, AWS, FastAPI, Django",
    "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "1d85f6f7a168fd52",
+   "content_hash": "34e198c1b3ac4830",
+   "extra": {
+    "partner_type": null,
+    "job_levels": [
+     "MIDDLE"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-2755",
+   "source": "rallit",
+   "source_job_id": "rallit:2755",
+   "company": "딥노이드",
+   "title": "백엔드 개발자",
+   "url": "https://www.rallit.com/positions/2755",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [
+    "java",
+    "spring",
+    "spring-boot",
+    "jpa",
+    "kotlin",
+    "mongodb",
+    "kafka",
+    "kubernetes"
+   ],
+   "region": "미기재",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "Java, Spring, Spring Boot, JPA, Kotlin, MongoDB, Kafka, Kubernetes",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "e234de28d9ade0b8",
    "extra": {
     "partner_type": null,
     "job_levels": [
@@ -7683,7 +7737,7 @@
    "stack": "Java, Spring, Spring Boot, JavaScript, Vue",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "1add020a771444cc",
    "extra": {
@@ -7719,7 +7773,7 @@
    "stack": "Java, Spring, Spring Boot, JPA, JavaScript, Vue",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bcf2cb0b4897cecf",
    "extra": {
@@ -7752,7 +7806,7 @@
    "stack": "Java, Spring, Spring Boot",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "641c42e3cd804d9d",
    "extra": {
@@ -7787,7 +7841,7 @@
    "stack": "Java, Python, JavaScript, Vue, MySQL",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "fa7b668a9f07b328",
    "extra": {
@@ -7826,7 +7880,7 @@
    "stack": "Python, PostgreSQL, MongoDB, Docker, Linux, Git, Nginx, PyTorch, FastAPI",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d18912db122bea35",
    "extra": {
@@ -7865,7 +7919,7 @@
    "stack": "Java, PostgreSQL, Redis, Docker, Git, CI/CD, gRPC",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "84dbeb78397c5a97",
    "extra": {
@@ -7873,44 +7927,6 @@
     "job_levels": [
      "SENIOR",
      "TOP"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-4408",
-   "source": "rallit",
-   "source_job_id": "rallit:4408",
-   "company": "트레이스포스",
-   "title": "백엔드 엔지니어 (Go) — 트레이스포스 엔지니어",
-   "url": "https://www.rallit.com/positions/4408",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [
-    "postgresql",
-    "docker",
-    "kubernetes",
-    "aws",
-    "linux",
-    "git",
-    "grpc",
-    "security"
-   ],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "PostgreSQL, Docker, Kubernetes, AWS, Linux, Git, gRPC, 보안",
-   "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "4694c3eb79dbe1c1",
-   "extra": {
-    "partner_type": null,
-    "job_levels": [
-     "MIDDLE"
     ]
    }
   },
@@ -7940,7 +7956,7 @@
    "stack": "Java, Spring, SQL, MySQL, MariaDB, Git",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "8f36d59da860cb00",
    "extra": {
@@ -7969,9 +7985,39 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c8e8d437a7a44389",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-8555",
+   "source": "rallit",
+   "source_job_id": "rallit:8555",
+   "company": "슈퍼센트",
+   "title": "[AD-Tech] 백엔드 개발자(4~8년)",
+   "url": "https://www.rallit.com/positions/8555",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "613741645134d9d5",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -7999,7 +8045,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "58d92d1c6403b08f",
    "extra": {
@@ -8029,7 +8075,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "49c33a42588fa603",
    "extra": {
@@ -8059,7 +8105,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3e0243658409a599",
    "extra": {
@@ -8091,7 +8137,7 @@
    "stack": "DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c7ad8cbaef20bc35",
    "extra": {
@@ -8124,7 +8170,7 @@
    "stack": "Java, Spring",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "1ac10ca8b1f57dfd",
    "extra": {
@@ -8136,27 +8182,27 @@
    }
   },
   {
-   "job_id": "rallit-8848",
+   "job_id": "rallit-8763",
    "source": "rallit",
-   "source_job_id": "rallit:8848",
-   "company": "업밸류",
-   "title": "백엔드 개발 리드",
-   "url": "https://www.rallit.com/positions/8848",
+   "source_job_id": "rallit:8763",
+   "company": "두꺼비세상",
+   "title": "피터팬의 좋은방 구하기 서비스 백엔드 개발자",
+   "url": "https://www.rallit.com/positions/8763",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
    "skills": [],
-   "region": "서울",
+   "region": "미기재",
    "exp_tier": "경력",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "f3fa87a30633b6ab",
+   "content_hash": "30fda5398592ba69",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8166,87 +8212,29 @@
    }
   },
   {
-   "job_id": "rallit-9021",
+   "job_id": "rallit-9012",
    "source": "rallit",
-   "source_job_id": "rallit:9021",
-   "company": "스튜디오키코",
-   "title": "백엔드 개발자",
-   "url": "https://www.rallit.com/positions/9021",
+   "source_job_id": "rallit:9012",
+   "company": "큐픽스",
+   "title": "백엔드 엔지니어(AWS, Ruby, API, AI)",
+   "url": "https://www.rallit.com/positions/9012",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
+   "skills": [
+    "aws"
+   ],
+   "region": "경기",
    "exp_tier": "경력",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
-   "stack": "",
+   "stack": "AWS",
    "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "6490cedecd9b9254",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9085",
-   "source": "rallit",
-   "source_job_id": "rallit:9085",
-   "company": "스킨서울랩(SkinseoulLab)",
-   "title": "시니어 백엔드 엔지니어",
-   "url": "https://www.rallit.com/positions/9085",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "0b420bdec875ce46",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9146",
-   "source": "rallit",
-   "source_job_id": "rallit:9146",
-   "company": "모라이(MORAI)",
-   "title": "디지털트윈·시뮬레이션 플랫폼 백엔드 개발자 (1년 계약직)",
-   "url": "https://www.rallit.com/positions/9146",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "abc1c2063ad11d33",
+   "content_hash": "4590ad9c0324209d",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8274,9 +8262,39 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "57e094fb41ef75e1",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9210",
+   "source": "rallit",
+   "source_job_id": "rallit:9210",
+   "company": "청림인베스트",
+   "title": "백엔드 개발자",
+   "url": "https://www.rallit.com/positions/9210",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "미기재",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "e26fcf657d9a5e33",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8304,7 +8322,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "d283f8ac27ff56e5",
    "extra": {
@@ -8337,7 +8355,7 @@
    "stack": "Java, Spring",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c8bdcbf742429199",
    "extra": {
@@ -8369,9 +8387,39 @@
    "stack": "Python",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "66ab2bd4e45abe52",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9422",
+   "source": "rallit",
+   "source_job_id": "rallit:9422",
+   "company": "왓챠",
+   "title": "백엔드 개발자 - 미디어 플랫폼",
+   "url": "https://www.rallit.com/positions/9422",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "미기재",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "7c949f5be50e2208",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8404,39 +8452,9 @@
    "stack": "Java, Spring, Spring Boot, AWS",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "3c9cc303911fc855",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9572",
-   "source": "rallit",
-   "source_job_id": "rallit:9572",
-   "company": "알고케어",
-   "title": "프로덕트 엔지니어 (백엔드, 5년 이상)",
-   "url": "https://www.rallit.com/positions/9572",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "백엔드",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "8fcfb85d8876b041",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8466,43 +8484,13 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f9d9e886936bf968",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
      "MIDDLE"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9623",
-   "source": "rallit",
-   "source_job_id": "rallit:9623",
-   "company": "스페이스비전에이아이",
-   "title": "풀스택/백엔드 엔지니어 (5년 이상)",
-   "url": "https://www.rallit.com/positions/9623",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "풀스택",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "80d96264bd135897",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "MIDDLE",
-     "SENIOR"
     ]
    }
   },
@@ -8525,7 +8513,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c7a3c896bad3c44f",
    "extra": {
@@ -8537,12 +8525,12 @@
    }
   },
   {
-   "job_id": "rallit-9669",
+   "job_id": "rallit-9654",
    "source": "rallit",
-   "source_job_id": "rallit:9669",
-   "company": "코리아포트원",
-   "title": "백엔드개발자 Back-end Engineer (5년이상)",
-   "url": "https://www.rallit.com/positions/9669",
+   "source_job_id": "rallit:9654",
+   "company": "컬리",
+   "title": "커머스 백엔드 개발자 (상품/주문/회원/파트너)",
+   "url": "https://www.rallit.com/positions/9654",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
@@ -8554,10 +8542,40 @@
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "95d373de4bd2b098",
+   "content_hash": "5da7ecbe7e0ec7e8",
+   "extra": {
+    "partner_type": "WANTED",
+    "job_levels": [
+     "MIDDLE",
+     "SENIOR"
+    ]
+   }
+  },
+  {
+   "job_id": "rallit-9675",
+   "source": "rallit",
+   "source_job_id": "rallit:9675",
+   "company": "힐링페이퍼(강남언니)",
+   "title": "[AI Foundation] 백엔드 개발자",
+   "url": "https://www.rallit.com/positions/9675",
+   "deadline": null,
+   "deadline_now": "상시",
+   "deadline_type": "ROLLING",
+   "skills": [],
+   "region": "서울",
+   "exp_tier": "경력",
+   "group": "",
+   "category": "백엔드",
+   "employment_type": "미기재",
+   "stack": "",
+   "process": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "ACTIVE",
+   "content_hash": "3ee5edaf25447750",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8588,7 +8606,7 @@
    "stack": "Java, Python",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "c10f036fadab8ecc",
    "extra": {
@@ -8600,12 +8618,12 @@
    }
   },
   {
-   "job_id": "rallit-9733",
+   "job_id": "rallit-9734",
    "source": "rallit",
-   "source_job_id": "rallit:9733",
+   "source_job_id": "rallit:9734",
    "company": "피에프씨테크놀로지스",
-   "title": "Backend Engineer(백엔드 엔지니어)",
-   "url": "https://www.rallit.com/positions/9733",
+   "title": "Backend Engineer(백엔드 엔지니어) - BizOps",
+   "url": "https://www.rallit.com/positions/9734",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
@@ -8617,10 +8635,10 @@
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "10c953e88be8e11c",
+   "content_hash": "03e3f5593d72f3f3",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8648,7 +8666,7 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "477009f1e31b2f99",
    "extra": {
@@ -8679,7 +8697,7 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "db367e8667cb854b",
    "extra": {
@@ -8711,7 +8729,7 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "22efe9d1cfdae048",
    "extra": {
@@ -8743,7 +8761,7 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "533dce38000fd809",
    "extra": {
@@ -8775,7 +8793,7 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "4a27a1e2901c3a1f",
    "extra": {
@@ -8805,39 +8823,9 @@
    "stack": "",
    "process": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cfd8aad7906605fc",
-   "extra": {
-    "partner_type": "WANTED",
-    "job_levels": [
-     "MIDDLE",
-     "SENIOR"
-    ]
-   }
-  },
-  {
-   "job_id": "rallit-9916",
-   "source": "rallit",
-   "source_job_id": "rallit:9916",
-   "company": "인플루엔셜(윌라)",
-   "title": "풀스택(백엔드/프론트엔드) 개발 파트장",
-   "url": "https://www.rallit.com/positions/9916",
-   "deadline": null,
-   "deadline_now": "상시",
-   "deadline_type": "ROLLING",
-   "skills": [],
-   "region": "서울",
-   "exp_tier": "경력",
-   "group": "",
-   "category": "풀스택",
-   "employment_type": "미기재",
-   "stack": "",
-   "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "status": "ACTIVE",
-   "content_hash": "958e898bd24fa736",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
@@ -8867,7 +8855,7 @@
    "stack": "Java",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "cd0621ba2237994f",
    "extra": {
@@ -8879,12 +8867,12 @@
    }
   },
   {
-   "job_id": "rallit-9983",
+   "job_id": "rallit-9975",
    "source": "rallit",
-   "source_job_id": "rallit:9983",
-   "company": "누리미디어(DBpia)",
-   "title": "[AI사업] AI 서비스 백엔드 개발자 (6년 이상)",
-   "url": "https://www.rallit.com/positions/9983",
+   "source_job_id": "rallit:9975",
+   "company": "알라딘커뮤니케이션",
+   "title": "개발2팀 백엔드 엔지니어",
+   "url": "https://www.rallit.com/positions/9975",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
@@ -8896,14 +8884,14 @@
    "employment_type": "미기재",
    "stack": "",
    "process": "",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "6c5b1d311d7053e1",
+   "content_hash": "5a166b963f586cd5",
    "extra": {
     "partner_type": "WANTED",
     "job_levels": [
-     "MIDDLE"
+     "SENIOR"
     ]
    }
   },
@@ -8928,7 +8916,7 @@
    "stack": "Android",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "f2b59f0325dfee96",
    "extra": {
@@ -8957,7 +8945,7 @@
    "stack": "QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "ffdd5f4702858872",
    "extra": {
@@ -8986,7 +8974,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "0207074f6ceed2cf",
    "extra": {
@@ -9015,7 +9003,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "2d7c6d81a6506d70",
    "extra": {
@@ -9044,7 +9032,7 @@
    "stack": "보안",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "e0c08f1d61ab10a2",
    "extra": {
@@ -9071,7 +9059,7 @@
    "stack": "OCI Power",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "a55288913daa08c1",
    "extra": {
@@ -9101,7 +9089,7 @@
    "stack": "JavaScript, React",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "97d340640ada2e9a",
    "extra": {
@@ -9141,7 +9129,7 @@
    "stack": "Java, Spring, JavaScript, Node.js, MongoDB, Docker, Kubernetes, AWS, Git, CI/CD, MSA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "103b0af59d6a5c73",
    "extra": {
@@ -9176,7 +9164,7 @@
    "stack": "C/C++, Git, LLM, iOS, 보안, QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "1b3dbd0cd901710a",
    "extra": {
@@ -9209,7 +9197,7 @@
    "stack": "C/C++, LLM, 보안, QA",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "790fd38b33dc85c5",
    "extra": {
@@ -9259,7 +9247,7 @@
    "stack": "Java, Spring, Spring Boot, JavaScript, TypeScript, React, Vue, Next.js, MySQL, Redis, Elasticsearch, Kafka, Docker, AWS, Linux, Git, CI/CD, Tomcat, REST API, 보안, DevOps/SRE",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "84451ab4f0404c51",
    "extra": {
@@ -9291,7 +9279,7 @@
    "stack": "Spring, JavaScript, Node.js",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "384fb3982e568579",
    "extra": {
@@ -9302,32 +9290,30 @@
    }
   },
   {
-   "job_id": "rallit-3461",
+   "job_id": "rallit-1962",
    "source": "rallit",
-   "source_job_id": "rallit:3461",
-   "company": "다이노즈",
-   "title": "Nest.js / Node.js 백엔드 개발자",
-   "url": "https://www.rallit.com/positions/3461",
+   "source_job_id": "rallit:1962",
+   "company": "리빌더AI",
+   "title": "[리빌더AI] 백엔드 개발자 모집",
+   "url": "https://www.rallit.com/positions/1962",
    "deadline": null,
    "deadline_now": "상시",
    "deadline_type": "ROLLING",
    "skills": [
-    "javascript",
-    "nodejs",
-    "postgresql",
-    "aws"
+    "java",
+    "spring"
    ],
    "region": "서울",
    "exp_tier": "미기재",
    "group": "",
    "category": "백엔드",
    "employment_type": "미기재",
-   "stack": "JavaScript, Node.js, PostgreSQL, AWS",
+   "stack": "Java, Spring",
    "process": "",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
-   "content_hash": "f5692e61a879c71b",
+   "content_hash": "a08af40d6cbaf3af",
    "extra": {
     "partner_type": null,
     "job_levels": [
@@ -9359,7 +9345,7 @@
    "stack": "JavaScript, TypeScript, React, Docker",
    "process": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "ACTIVE",
    "content_hash": "bbd63118d9bb3fb9",
    "extra": {
