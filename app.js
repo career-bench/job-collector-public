@@ -12,7 +12,7 @@
   var PAGE = 30;
   var KST_MS = 9 * 3600 * 1000;
   // 카드의 기술 스택 칩 → Study Deck 해당 스킬 학습 화면 (?skills=<skill id>)
-  var STUDY_DECK_URL = 'https://henu-1004.github.io/study-deck/';
+  var STUDY_DECK_URL = 'https://career-bench.github.io/study-deck/';
   var SHORT_SOURCE = {
     'greeting-ats': '그리팅 기업 채용 페이지',
     'ninehire-ats': '나인하이어 기업 채용 페이지',

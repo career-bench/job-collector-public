@@ -21,7 +21,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS_PATH = ROOT / "config" / "skills.json"
-STUDY_DECK_BASE = "https://henu-1004.github.io/study-deck/"
+STUDY_DECK_BASE = "https://career-bench.github.io/study-deck/"
 SOURCE_LABEL = {
     "greeting-ats": "그리팅(기업 채용)",
     "ninehire-ats": "나인하이어(기업 채용)",

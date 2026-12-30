@@ -2,11 +2,11 @@
 
 공개적으로 허용된 소스(기업 ATS 공개 채용 페이지 + 랠릿 공개 목록 JSON + 공공 API 구조)만 수집해
 `data/jobs_live.json` 으로 정규화하는 채용 공고 수집기입니다.
-비공개 개인 수집기(`henu-1004/job-collector`)와는 저장소·데이터가 완전히 분리되어 있습니다.
+비공개 개인 수집기(`career-bench/job-collector`)와는 저장소·데이터가 완전히 분리되어 있습니다.
 
 - **매일 03:17 KST** GitHub Actions cron(`17 18 * * *`)으로 자동 수집
 - 수집 → 정규화 → 중복 제거 → 직전 실행과 병합 → **CI 출력 게이트** → `data/jobs_live.json` 커밋
-- **공개 잡보드 (GitHub Pages)**: <https://henu-1004.github.io/job-collector-public/> — `public_web: true` 소스만 노출하는 정적 검색·필터 페이지 (`index.html`·`style.css`·`app.js`)
+- **공개 잡보드 (GitHub Pages)**: <https://career-bench.github.io/job-collector-public/> — `public_web: true` 소스만 노출하는 정적 검색·필터 페이지 (`index.html`·`style.css`·`app.js`)
 - **로컬 개인화 매칭**(`local/`) — 내 프로필과 대조해 보유/부족 스택·매칭 사유·노이즈 컷을 로컬 HTML/JSON 리포트로 출력
 
 > ⚠️ 이 저장소에는 잡코리아·사람인 웹·원티드 웹·점핏·인크루트·그룹바이·직행·캐치 등
@@ -184,7 +184,7 @@ python -m local.match
 - **노이즈 컷 (`excluded`)**: 경력 요구(`경력`·`1~3년`·제목 "N년 이상"), 기피 키워드·기피 기업, 비개발, 직무·스택 불일치, 마감 지남
 - 각 공고에 `matched_skills`(보유) · `missing_skills`(부족) · `learning_skills`(학습 중) ·
   `reasons[]`(매칭 사유) · `noise_flags[]` · `soft_flags[]` · `projects[]`(쓸 소재) ·
-  `study_url`(부족 스택 → `https://henu-1004.github.io/study-deck/?skills=…`) 를 담습니다.
+  `study_url`(부족 스택 → `https://career-bench.github.io/study-deck/?skills=…`) 를 담습니다.
 - 리포트 상단의 "자주 부족한 스택"은 매칭·확인 필요 공고에서 센 요구 스택이며 study-deck 딥링크로 이어집니다.
 
 ### 2026-12-22 예시 실행 결과 (예시 프로필 기준)
@@ -228,7 +228,7 @@ python -m local.match
 
 ## 8. 공개 잡보드 (GitHub Pages)
 
-- **주소**: <https://henu-1004.github.io/job-collector-public/>
+- **주소**: <https://career-bench.github.io/job-collector-public/>
 - **구성**: 저장소 루트의 정적 파일(`index.html` · `style.css` · `app.js`) + `.nojekyll`. 서버·DB·로그인·빌드 없음. GitHub Pages 소스 = `main` 브랜치 루트(`/`).
 - **자동 반영**: `.github/workflows/collect.yml` 이 매일 03:17 KST 수집 후 커밋하는 `data/jobs_live.json` 을 페이지가 직접 읽는다(워크플로 파일은 수정하지 않음 — GitHub App 에 `workflows` 권한이 없다). `main` 커밋 → GitHub Pages 자동 배포 → 다음 방문 시 반영.
 - **공개 필터(핵심)**: 페이지는 `config/source-registry.json` 의 `sources[].public_web === true` 인 소스만 렌더링한다. 레지스트리를 못 읽으면 아무 공고도 그리지 않는다(fail-closed). `data/jobs_live.json` 에는 모든 소스가 있지만, 공개 화면에는 허용 소스만 화이트리스트 필드로 투영한다.
@@ -268,7 +268,7 @@ python -m local.match
 - 개인별 추천 등급(S/A/B)·지원 이력·프로필 등 개인정보는 스키마에 없다.
 - 생성: `python -m core.public_export --in data/jobs_live.json --out data/jobs_public.json` (같은 `public_web` 기준·같은 화이트리스트). `data/jobs_public.json` 은 자동 커밋하지 않고 필요할 때 생성한다 — 정본은 `data/jobs_live.json` + `public_web` 플래그.
 - 공개 페이지 딥링크(필터 쿼리): `?q=` 검색어 · `?cat=` 직무 · `?region=` 지역 · `?exp=` 경력 · `?skill=` 스킬 id · `?deadline=all` 마감 포함 · `?sort=deadline|recent|company`.
-- **기술 스택 칩 → Study Deck**: 카드의 기술 스택 칩은 `https://henu-1004.github.io/study-deck/?skills=<skill id>` 로 이동한다(예: `?skills=java`). 상단 필터 바의 기술 스택 드롭다운과 빠른 칩은 공개 보드 안에서의 필터다.
+- **기술 스택 칩 → Study Deck**: 카드의 기술 스택 칩은 `https://career-bench.github.io/study-deck/?skills=<skill id>` 로 이동한다(예: `?skills=java`). 상단 필터 바의 기술 스택 드롭다운과 빠른 칩은 공개 보드 안에서의 필터다.
 
 ### 8.3 서비스 간 책임 분리 (확장 대비)
 
@@ -278,7 +278,7 @@ python -m local.match
 | `job-collector` (비공개) | 개인용 수집기 | 사용하지 않음(분리 유지) |
 | `job-board` (개인화) | 개인 프로필·등급·지원 이력 | 사용하지 않음(분리 유지) |
 | `자소서랍` (계획) | 사용자 프로필·지원 이력·매칭 | `jobs_public.json` 또는 딥링크(`?skill=java&region=부산`)로 공개 공고를 소비. 매칭·프로필은 자소서랍 책임 |
-| `Study Deck` | 스택별 학습 | 카드의 기술 스택 칩이 `https://henu-1004.github.io/study-deck/?skills=<skill id>` 로 이동 (Study Deck 쪽에서 `?skills=`·`?q=` 쿼리 필터 수신) |
+| `Study Deck` | 스택별 학습 | 카드의 기술 스택 칩이 `https://career-bench.github.io/study-deck/?skills=<skill id>` 로 이동 (Study Deck 쪽에서 `?skills=`·`?q=` 쿼리 필터 수신) |
 
 ### 8.4 한계·주의
 

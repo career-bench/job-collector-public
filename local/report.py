@@ -366,7 +366,7 @@ def render_html(report: dict[str, Any]) -> str:
 
   <footer>
     <span>데이터: {esc(report.get('jobs_file') or 'jobs_live.json')} · 기준일 {esc(report.get('today'))} · 프로필: {esc(prof['name'])}</span>
-    <span><a href="https://henu-1004.github.io/study-deck/" target="_blank" rel="noopener">Study Deck</a> · 로컬에서만 생성된 리포트입니다(외부 전송 없음)</span>
+    <span><a href="https://career-bench.github.io/study-deck/" target="_blank" rel="noopener">Study Deck</a> · 로컬에서만 생성된 리포트입니다(외부 전송 없음)</span>
   </footer>
 </main>
 <script>{JS}</script>

@@ -18,7 +18,7 @@ from typing import Any
 
 DEFAULT_UA = (
     "job-collector-public/0.1 "
-    "(+https://github.com/henu-1004/job-collector-public)"
+    "(+https://github.com/career-bench/job-collector-public)"
 )
 
 

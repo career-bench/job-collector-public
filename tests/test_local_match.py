@@ -127,7 +127,7 @@ class LocalMatchTest(unittest.TestCase):
         self.assertTrue(any("지역 우선: 부산" in x for x in r["reasons"]))
         self.assertTrue(any("마감 임박" in x for x in r["reasons"]))
         self.assertTrue(any(p["name"] == "FLOBANK" for p in r["projects"]))
-        self.assertEqual(r["study_url"], "https://henu-1004.github.io/study-deck/?skills=mongodb,kafka")
+        self.assertEqual(r["study_url"], "https://career-bench.github.io/study-deck/?skills=mongodb,kafka")
 
     def test_noise_cut_avoid_keyword(self):
         r = self.by_id["midas-si-2"]
